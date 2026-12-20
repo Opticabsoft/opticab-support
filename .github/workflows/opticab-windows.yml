@@ -1,0 +1,17 @@
+name: Opticab Support - Windows
+
+on:
+  push:
+    branches: [build]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    uses: ./.github/workflows/opticab-build.yml
+    secrets: inherit
+    with:
+      upload-artifact: true
+      upload-tag: "v1.5.5-opticab"
