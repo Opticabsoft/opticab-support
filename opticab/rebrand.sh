@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Aplica numele, logo-ul si serverul Opticab Support peste sursa RustDesk (AGPL-3.0).
+# Aplica numele, logo-ul si serverul ClarSoft Support peste sursa RustDesk (AGPL-3.0).
 # Rulat automat de .github/workflows/opticab-build.yml dupa checkout.
 # Variabile: OPTICAB_SERVER (IP sau domeniu), OPTICAB_KEY (cheia publica a serverului).
 set -euo pipefail
 
-APP_NAME="OpticabSupport"          # nume intern (fara spatii: e folosit la serviciu, foldere, link-uri)
-DISPLAY_NAME="Opticab Support"     # nume afisat in proprietatile .exe
+APP_NAME="ClarSoftSupport"          # nume intern (fara spatii: e folosit la serviciu, foldere, link-uri)
+DISPLAY_NAME="ClarSoft Support"     # nume afisat in proprietatile .exe
 SERVER="${OPTICAB_SERVER:?Lipseste variabila OPTICAB_SERVER}"
 KEY="${OPTICAB_KEY:?Lipseste variabila OPTICAB_KEY}"
 
@@ -45,4 +45,4 @@ cp "$A/logo.png" flutter/assets/logo.png
 # 4. Interfata fara "RustDesk" vizibil
 python3 opticab/patch_ui.py
 
-echo "Opticab Support: branding aplicat (server $SERVER)."
+echo "ClarSoft Support: branding aplicat (server $SERVER)."

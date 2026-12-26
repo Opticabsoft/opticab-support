@@ -1,4 +1,4 @@
-name: Opticab Support - Windows
+name: ClarSoft Support - Windows
 
 on:
   push:
@@ -14,4 +14,4 @@ jobs:
     secrets: inherit
     with:
       upload-artifact: true
-      upload-tag: "v1.5.5-opticab"
+      upload-tag: "v1.5.7-clarsoft"
