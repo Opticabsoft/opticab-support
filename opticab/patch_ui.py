@@ -1,6 +1,6 @@
 # Scoate brandingul RustDesk din interfata (pastreaza doar nota de licenta AGPL in "Despre").
 import re, sys
-SITE = "https://clarsoft.ro"
+SITE = "https://paralabs.ro"
 
 def edit(path, pairs, regex=False):
     s = open(path, encoding="utf-8").read()
